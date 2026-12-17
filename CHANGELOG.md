@@ -1,3 +1,10 @@
+# [21.2.0](https://github.com/mll-lab/react-components/compare/v21.1.2...v21.2.0) (2026-12-17)
+
+
+### Features
+
+* **Table:** accept null as dataSource ([9a00fa6](https://github.com/mll-lab/react-components/commit/9a00fa6d6b7604b2027f64e98de85e77ed887d1e))
+
 ## [21.1.2](https://github.com/mll-lab/react-components/compare/v21.1.1...v21.1.2) (2026-11-10)
 
 
